@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Generated artefacts (regenerate with the pipeline in README.md).
+# powerbi/exports/ is deliberately NOT ignored: those CSVs are the committed
+# star schema that the Power BI report is built from.
+data/*.csv
+data/*.db
+data/*.sqlite
+excel/*.xlsx
+sql/out/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

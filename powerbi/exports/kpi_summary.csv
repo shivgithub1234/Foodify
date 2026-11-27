@@ -1,0 +1,21 @@
+metric_group,metric,value,unit
+Volume,Total events,50000.0,count
+Volume,Total sessions,10682.0,count
+Volume,Active users,986.0,count
+Volume,Registered users,1000.0,count
+Volume,Total orders,2931.0,count
+Revenue,Net revenue,1402501.0,currency
+Revenue,Average order value (AOV),478.51,currency
+Revenue,Average items per order,3.15,count
+Revenue,Average discount,8.9,pct
+Revenue,Revenue per active user (ARPU),1422.42,currency
+Conversion,Session to order conversion,27.4,pct
+Conversion,Menu view to cart,54.3,pct
+Conversion,Cart to checkout,67.4,pct
+Conversion,Checkout to order,75.0,pct
+Conversion,Cart abandonment,49.5,pct
+Retention,Buyer activation (ordered at least once),76.7,pct
+Retention,Repeat order rate (2+ orders),71.7,pct
+Retention,Lapsed buyers (60+ days quiet),39.0,pct
+Retention,Window shoppers (never convert),21.5,pct
+Operations,Average delivery time,33.5,minutes

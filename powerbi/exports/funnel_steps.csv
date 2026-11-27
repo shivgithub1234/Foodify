@@ -1,0 +1,6 @@
+step_no,funnel_step,sessions,step_conv_pct,overall_conv_pct,sessions_lost,drop_off_pct
+1,session_start,10682,,100.0,0,
+2,menu_view,10682,100.0,100.0,0,0.0
+3,add_to_cart,5800,54.3,54.3,4882,45.7
+4,checkout_start,3909,67.4,36.6,1891,32.6
+5,order_placed,2931,75.0,27.4,978,25.0
